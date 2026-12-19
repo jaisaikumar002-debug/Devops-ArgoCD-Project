@@ -1,14 +1,14 @@
 
-# Use Nginx as the base image
+# Use Nginx base image
 FROM nginx:latest
 
-# Remove default Nginx HTML files
+# Remove default Nginx HTML content
 RUN rm -rf /usr/share/nginx/html/*
 
-# Copy your application HTML file
+# Copy custom application HTML
 COPY index.html /usr/share/nginx/html/index.html
 
-# Expose port 80
+# Expose application port
 EXPOSE 80
 
 # Start Nginx
