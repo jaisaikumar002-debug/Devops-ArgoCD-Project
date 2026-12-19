@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: myapp-container
-          image: YOUR_DOCKERHUB_USERNAME/myapp:latest
+          image: 757957162256.dkr.ecr.ap-south-1.amazonaws.com/myapp:latest
           imagePullPolicy: Always
 
           ports:
