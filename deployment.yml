@@ -1,3 +1,4 @@
+
 apiVersion: apps/v1
 kind: Deployment
 
@@ -21,7 +22,10 @@ spec:
     spec:
       containers:
         - name: myapp-container
-          image: nginx:latest
+          image: YOUR_DOCKERHUB_USERNAME/myapp:latest
+          imagePullPolicy: Always
 
           ports:
-            - containerPort: 80
+            - name: http
+              containerPort: 80
+              protocol: TCP
