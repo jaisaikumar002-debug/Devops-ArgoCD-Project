@@ -46,7 +46,7 @@ aws sts get-caller-identity
 # Step 10: Create EKS cluster
 eksctl create cluster \
 --name test \
---region us-east-1 \
+--region ap-south-1 \
 --node-type t2.medium \
 --nodes 2
 
